@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio de Sesión</title>
+    <link rel="stylesheet" href="estilolongi.css">
+</head>
+<body>
+    <main class="contenedor"> 
+        <section class="tarjeta-longi" id="longicard">
+            <h1>inicio de sesion</h1>
+            <p class="descripcion">INGRESE SUS CREDENCIALES AL SISTEMA</p>
+            
+            <form id="formlongi">
+                <div class="grup1">
+                    <label for="usuario">Usuario</label>
+                    <select id="rol" style="width: 100%;">
+                        <option value="admin">Administrador</option>
+                        <option value="alumno">Alumno</option>
+                        <option value="docente">Docente</option>
+                        <option value="chofer">Chofer</option>
+                        <option value="andi">Andi</option>
+                        <option value="jugador">Jugador</option>
+                    </select>
+                    <input type="text" id="usuario" placeholder="ingrese su usuario">
+                    <small id="error-usuario" class="error"></small> 
+                </div>
+                <div class="grup">
+                    <label for="contrasena">Contraseña</label>
+                    <input type="password" id="contrasena" placeholder="ingrese su contraseña">
+                    <small id="error-contrasena" class="error"></small>
+                </div>
+                <div class="checkbox-container">
+                    <label>
+                        <input type="checkbox" id="recordar">
+                        Mostrar contraseña
+                    </label>
+                </div>
+                <button type="submit">Ingresar</button>
+                <p id="mensajgeneral" class="mensaje"></p>
+            </form>
+        </section>
+
+        <section class="bienvenida oculto" id="paraIBIenvenida">
+            <h2>acceso concedido</h2>
+            <p>bienvenido/a, <strong id="nombre-usuario"></strong></p>
+            <button id="btn-cerrar">cerrar sesion</button>
+        </section>
+    </main>
+
+    <script src="contraseña.js"></script>
+</body>
+</html>

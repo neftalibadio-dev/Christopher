@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica: Registro de Solicitudes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="contenedor-practica">
+        <h2>Formulario de Solicitud</h2>
+        <form id="formSolicitud">
+            <!-- Nombre -->
+            <div class="grupo-campo">
+                <label for="nombre">Nombre Completo:</label>
+                <input type="text" id="nombre" placeholder="Ej. Juan Pérez">
+            </div>
+            <!-- Correo -->
+            <div class="grupo-campo">
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" placeholder="Ej. juan@correo.com">
+            </div>
+            <!-- Asunto -->
+            <div class="grupo-campo">
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" placeholder="Ej. Soporte Técnico / Consulta">
+            </div>
+            <!-- Mensaje -->
+            <div class="grupo-campo">
+                <label for="mensaje">Mensaje o Detalles:</label>
+                <textarea id="mensaje" rows="5" placeholder="Escribe aquí tu solicitud..."></textarea>
+            </div>
+            <!-- Botón con vida -->
+            <button type="button" id="btnRegistrar">
+                <span class="icono"></span>
+                <span class="texto-btn">Registrar Solicitud</span>
+            </button>
+        </form>
+        <!-- Mensajes -->
+        <div id="alertas" class="mensaje"></div>
+        <!-- Resultados -->
+        <div id="pantallaDatos" class="visualizacion-datos">
+            <h3> Datos de la Última Solicitud</h3>
+            <div class="dato-item">
+                <strong>Nombre:</strong>
+                <span id="resNombre"></span>
+            </div>
+            <div class="dato-item">
+                <strong>Correo:</strong>
+                <span id="resCorreo"></span>
+            </div>
+            <div class="dato-item">
+                <strong>Asunto:</strong>
+                <span id="resAsunto"></span>
+            </div>
+            <div class="dato-item">
+                <strong>Mensaje:</strong>
+                <span id="resMensaje"></span>
+            </div>
+        </div>
+    </div>
+    <script src="scrpt.js"></script>
+</body>
+</html>

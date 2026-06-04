@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+    <title>Contacto Kenworth</title>
+    <link rel="stylesheet" href="contacto.css">
+</head>
+<body>
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+        <h1>Kenworth</h1>
+        <nav class="menu">
+            <a href="index.html">Inicio</a>
+            <a href="servicio.html">Servicios</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+    <!-- CONTENIDO -->
+    <main class="contenido">
+        <section class="contacto">
+            <h2>Contacto Kenworth</h2>
+            <p>
+                Comunícate con nosotros para más información.
+            </p>
+        </section>
+        <!-- FORMULARIO -->
+        <section class="formulario">
+            <!-- NOMBRE -->
+            <article class="campo">
+                <label>Nombre</label>
+                <input type="text"
+                id="nombre"
+                placeholder="Ingrese su nombre">
+            </article>
+            <!-- CORREO -->
+            <article class="campo">
+                <input type="email"
+                id="correo"
+                placeholder="Ingrese su correo">
+            </article>
+            <!-- MENSAJE -->
+            <article class="campo">
+                <label>Mensaje</label>
+                <textarea id="mensaje"
+                rows="5"
+                placeholder="Escriba su mensaje"></textarea>
+            </article>
+            <!-- BOTON -->
+            <button onclick="enviarWhatsApp()">
+                Enviar Mensaje
+            </button>
+        </section>
+    </main>
+    <!-- PIE -->
+    <footer class="pie">
+        <p>
+            Christopher Neftali Lopez Badio
+        </p>
+    </footer>
+    <!-- JAVASCRIPT -->
+    <script>
+        function enviarWhatsApp(){
+            let nombre =
+            document.getElementById("nombre").value;
+            let correo =
+            document.getElementById("correo").value;
+            let mensaje =
+            document.getElementById("mensaje").value;
+            let texto =
+            "Nombre: " + nombre +
+            "%0ACorreo: " + correo +
+            "%0AMensaje: " + mensaje;
+            let numero =
+            "77533708";
+            window.open(
+            "https://wa.me/" + numero +
+            "?text=" + texto,
+            "_blank");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* BODY */
+body{
+    background-color: black;
+    color: cyan;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* ENCABEZADO */
+.encabezado{
+    text-align: center;
+    padding: 25px;
+    border-bottom: 2px solid purple;
+}
+/* TITULO */
+.encabezado h1{
+    font-size: 50px;
+    color: cyan;
+    margin-bottom: 20px;
+}
+/* MENU */
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.menu a{
+    text-decoration: none;
+    color: rgb(89, 89, 255);
+    font-size: 20px;
+    transition: 0.3s;
+}
+/* EFECTO MENU */
+.menu a:hover{
+    color: cyan;
+    transform: scale(1.1);
+}
+/* CONTENIDO */
+.contenido{
+    width: 95%;
+    margin: auto;
+    padding: 30px 0;
+}
+/* SECCION CONTACTO */
+.contacto{
+    border: 2px solid blue;
+    padding: 30px;
+    margin-bottom: 30px;
+    background-color: rgba(0, 255, 255, 0.03);
+}
+.contacto h2{
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: cyan;
+}
+.contacto p{
+    font-size: 20px;
+}
+/* FORMULARIO */
+.formulario{
+    border: 2px solid red;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+/* CAMPOS */
+.campo{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+/* LABEL */
+.campo label{
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+/* INPUT Y TEXTAREA */
+.campo input,
+.campo textarea{
+    padding: 15px;
+    background-color: black;
+    border: 2px solid cyan;
+    color: white;
+    font-size: 17px;
+    outline: none;
+    transition: 0.3s;
+}
+/* EFECTO INPUT */
+.campo input:focus,
+.campo textarea:focus{
+    border-color: purple;
+    box-shadow: 0 0 10px cyan;
+}
+/* BOTON */
+button{
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background-color: cyan;
+    color: black;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+/* EFECTO BOTON */
+button:hover{
+    background-color: purple;
+    color: white;
+    transform: scale(1.02);
+}
+/* INFORMACION */
+.informacion{
+    border: 2px solid blue;
+    padding: 25px;
+    background-color: rgba(0, 255, 255, 0.03);
+}
+.informacion h2{
+    margin-bottom: 15px;
+    font-size: 35px;
+}
+/* PIE */
+.pie{
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid purple;
+    margin-top: 30px;
+}
+/* RESPONSIVE */
+@media(max-width:768px){
+    .encabezado h1{
+        font-size: 35px;
+    }
+    .menu{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .contacto h2{
+        font-size: 30px;
+    }
+    .campo input,
+    .campo textarea{
+        font-size: 15px;
+    }
+}

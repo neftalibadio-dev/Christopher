@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba JavaScript</title>
+    <link rel="stylesheet" href="prueba.css">
+</head>
+<body>
+
+    <div class="contenedor-tarea">
+        <h1>Grupo 5: Eventos DOM</h1>
+        
+        <form id="miFormulario">
+            <label for="inputNombre">Nombre de usuario:</label>
+            <input type="text" id="inputNombre" placeholder="Escribe aquí..." autocomplete="off">
+            
+            <p id="visor-texto">Esperando entrada...</p>
+
+            <div class="acciones">
+                <button type="button" id="btnAlerta">Lanzar Alerta</button>
+                
+                <button type="submit">Enviar Formulario</button>
+            </div>
+        </form>
+
+        <div id="caja-exito" class="oculto">
+            <p><strong>¡Logrado!</strong> El formulario ha sido procesado.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.contenedor-practica{
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+h2{
+    text-align: center;
+    color: #4f46e5;
+    margin-bottom: 20px;
+}
+
+.grupo-campo{
+    margin-bottom: 15px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+#btnRegistrar{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #4f46e5;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#btnRegistrar:hover{
+    background: #3730a3;
+}
+
+.mensaje{
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.visualizacion-datos{
+    margin-top: 20px;
+    padding: 15px;
+    background: #f4f4f4;
+    border-radius: 10px;
+}
+
+.dato-item{
+    margin: 8px 0;
+}
