@@ -13,7 +13,7 @@ HTML💻
 - Git💻
 - GitHub👨‍💻
 # Proyecto actual.
-Estoy aprendiendo asubir paginas web utilizando GitHub  😜
+Estoy aprendiendo asubir paginas web utilizando GitHub pages 😜
 
 # Meta técnica 
 En en el transcurso de estos tre años de la carrer de software espero aprender mas sobre lo que es la creacion de paginas web/sitios 
